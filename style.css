@@ -1,0 +1,119 @@
+:root{
+  --bg:#f7f7f7; --card:#fff; --accent:#2196f3; --accent-dark:#1769aa;
+  --muted:#777; --radius:10px;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, Arial, sans-serif;background:var(--bg);color:#111;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+
+header{background:#111;color:#fff;position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:space-between;max-width:1100px;margin:0 auto;padding:12px 20px}
+.brand{font-weight:700}
+.side-panel {position: fixed;top: 0;left: 0;width: 80px;height: 100%;background: #111;display: flex;align-items: center;
+                                                                                    justify-content: center;z-index: 200;}
+.vertical-text {writing-mode: vertical-rl; transform: rotate(180deg); color: #fff;font-weight: bold;letter-spacing: 4px;font-size: 1rem;}
+nav{display:flex;gap:6px;align-items:center}
+
+input.page-radio{display:none}
+
+nav label{
+  color:#fff;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600;font-size:0.95rem;opacity:0.95
+}
+nav label:hover, nav label:focus{background:rgba(255,255,255,0.05);outline:2px dashed rgba(255,255,255,0.06)}
+
+#r-home:checked ~ header nav label[for="r-home"],
+#r-history:checked ~ header nav label[for="r-history"],
+#r-infra:checked ~ header nav label[for="r-infra"],
+#r-culture:checked ~ header nav label[for="r-culture"],
+#r-about:checked ~ header nav label[for="r-about"],
+#r-contact:checked ~ header nav label[for="r-contact"]{
+  background:linear-gradient(90deg,var(--accent),#00c6ff);
+  color:#fff;
+  box-shadow:0 6px 20px rgba(33,150,243,0.15);
+  transform:translateY(-1px);
+}
+/* ========== Page sections ========== */
+main{padding:28px 20px 60px}
+.page{display:none;background:var(--card);border-radius:var(--radius);box-shadow:0 6px 24px rgba(0,0,0,0.06);padding:18px;margin-bottom:20px}
+#r-home:checked ~ main #home,
+#r-history:checked ~ main #history,
+#r-infra:checked ~ main #infrastructure,
+#r-culture:checked ~ main #culture,
+#r-about:checked ~ main #about,
+#r-contact:checked ~ main #contact{display:block}
+
+#r-home:checked ~ main #home{display:block}
+
+h1,h2{margin:0 0 12px}
+p{line-height:1.5;color:#222}
+
+/* ========== GALLERY ========== */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.gallery figure{margin:0;position:relative;border-radius:8px;overflow:hidden}
+.gallery img{width:100%;height:150px;object-fit:cover;display:block;transition:transform .25s ease;cursor:pointer}
+.gallery img:hover{transform:scale(1.04)}
+figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:linear-gradient(180deg,transparent,rgba(0,0,0,0.45));
+                                                                                                                color:#fff;font-size:0.9rem}
+
+/* ========== LIGHTBOX using :target ========== */
+.lightbox {
+  display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9);
+  align-items:center; justify-content:center; z-index:2000; padding:20px;
+}
+.lightbox:target{display:flex}
+.lightbox img{max-width:95%;max-height:85vh;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,0.6)}
+.lightbox .close{position:absolute;top:14px;right:18px;color:#fff;font-size:26px;font-weight:700;text-decoration:none}
+.lightbox .caption{position:absolute;left:20px;bottom:24px;color:#fff;font-size:0.95rem}
+
+/* ========== SKILL BARS ========== */
+.skills{max-width:720px}
+.skill-bar{background:#eee;border-radius:10px;padding:6px;margin-bottom:12px;overflow:hidden}
+.skill-bar .label{display:block;padding:6px 10px;font-weight:700;color:var(--muted)}
+.skill-bar .bar{height:26px;border-radius:8px;line-height:26px;padding-right:10px;text-align:right;color:#fff;font-weight:700;
+                                                                                    box-shadow:inset 0 -2px 6px rgba(0,0,0,0.06)}
+.bar.w80{width:80%;background:linear-gradient(90deg,#4caf50,#2196f3);animation:fill80 1.4s ease forwards}
+.bar.w50{width:50%;background:linear-gradient(90deg,#7e57c2,#9575cd);animation:fill50 1.4s ease forwards}
+.bar.w40{width:40%;background:linear-gradient(90deg,#ff8a65,#ffb74d);animation:fill40 1.4s ease forwards}
+.bar.w30{width:30%;background:linear-gradient(90deg,#ef5350,#e57373);animation:fill30 1.4s ease forwards}
+@keyframes fill80{from{width:0}to{width:80%}}
+@keyframes fill50{from{width:0}to{width:50%}}
+@keyframes fill40{from{width:0}to{width:40%}}
+@keyframes fill30{from{width:0}to{width:30%}}
+
+/* ========== TABLE ========== */
+.table-wrap{overflow:auto}
+table{width:100%;border-collapse:collapse;margin-top:8px}
+th,td{padding:10px;border:1px solid #eee;text-align:left;font-size:0.95rem}
+thead th{background:#fafafa;position:sticky;top:0}
+
+/* ========== MAP ========== */
+.map{border-radius:8px;overflow:hidden;margin:12px 0;height:320px}
+
+/* ========== CONTACT FORM ========== */
+.contact-form{max-width:640px;display:grid;gap:10px}
+.contact-form label{font-weight:600}
+.contact-form input[type="text"], .contact-form input[type="email"], .contact-form textarea, .contact-form select {
+  padding:10px;border:1px solid #ccc;border-radius:8px;font-size:1rem;background:#fff
+}
+.contact-form input:focus, .contact-form textarea:focus, .contact-form select:focus {
+  outline:3px solid rgba(33,150,243,0.12);border-color:var(--accent)
+}
+.contact-form input:invalid, .contact-form textarea:invalid, .contact-form select:invalid {
+  box-shadow:0 0 0 4px rgba(255,0,0,0.06)
+}
+.contact-form button{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;border:none;cursor:pointer;font-weight:700}
+.contact-form button:hover{background:var(--accent-dark)}
+
+/* ========== DETAILS/SUMMARY ========== */
+details summary{cursor:pointer;padding:8px;border-radius:8px;background:#f3f3f3;font-weight:700}
+details[open] summary{background:#e9f5ff}
+
+/* ========== FOOTER ========== */
+footer{padding:18px;text-align:center;color:var(--muted);font-size:0.95rem}
+
+/* ========== Responsive ========== */
+@media (max-width:720px){
+  .header-inner{padding:10px}
+  .gallery img{height:110px}
+}

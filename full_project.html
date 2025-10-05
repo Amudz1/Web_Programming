@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="stylesheet" href="style.css">
+<title>Торез</title>
+</head>
+<body>
+
+<!-- ====== SWAP PAGES ====== -->
+<input type="radio" name="page" id="r-home" class="page-radio" checked>
+<input type="radio" name="page" id="r-history" class="page-radio">
+<input type="radio" name="page" id="r-infra" class="page-radio">
+<input type="radio" name="page" id="r-culture" class="page-radio">
+<input type="radio" name="page" id="r-about" class="page-radio">
+<input type="radio" name="page" id="r-contact" class="page-radio">
+
+<header>
+  <div class="header-inner container">
+    <div class="brand">Amudzi</div>
+    <nav aria-label="Главное меню">
+      <label for="r-home">Главная</label>
+      <label for="r-history">История</label>
+      <label for="r-infra">Инфраструктура</label>
+      <label for="r-culture">Культура</label>
+      <label for="r-about">О разработчике</label>
+      <label for="r-contact">Контакты</label>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- ====== HOME ====== -->
+  <section id="home" class="page" aria-labelledby="home-title">
+    <h1 id="home-title">О городе Торез</h1>
+    <article>
+      <p><strong>Торез</strong> — город на востоке Донецкой области (в украинских документах — <em>Чистякове</em>). Город имеет промышленную историю, связанную с угледобычей и металлургией.</p>
+      <p class="meta" style="color:var(--muted)">Краткое описание, демография, экономическая роль региона. Исторические события — на странице «История».</p>
+    </article>
+     
+    <section aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Галерея</h2>
+      <div class="gallery" id="gallery-grid">
+        <figure>
+          <a href="#img1"><img src="https://pic.sirius.org.ru/di/A3TN/fontan-park-torez.jpg" alt="Центр города Торез"></a>
+          <figcaption>Центр города</figcaption>
+        </figure>
+        <figure>
+          <a href="#img2"><img src="https://torez-r897.gosweb.gosuslugi.ru/netcat_files/generated/110/176/400x300/3/ba83290b7e3d5595dd9610b8ea33fbf8.jpg" alt="Памятник шахтёрам"></a>
+          <figcaption>Памятник шахтёрам</figcaption>
+        </figure>
+        <figure>
+          <a href="#img3"><img src="https://core-pht-proxy.maps.yandex.ru/v1/photos/download?photo_id=j8Vw3SEbADcIlxaNqnVgwQ&image_size=XXL" alt="Городской парк"></a>
+          <figcaption>Городской парк</figcaption>
+        </figure>
+        <figure>
+          <a href="#img4"><img src="https://core-pht-proxy.maps.yandex.ru/v1/photos/download?photo_id=7bW9pEO3n51GAr6Pg75&image_size=X4L" alt="Краеведческий музей"></a>
+          <figcaption>Краеведческий музей</figcaption>
+        </figure>
+        <figure>
+          <a href="#img5"><img src="https://core-pht-proxy.maps.yandex.ru/v1/photos/download?photo_id=875OxD9L1JpHeXhNmXkboQ&image_size=XXL" alt="Церковь в Торезе"></a>
+          <figcaption>Церковь</figcaption>
+        </figure>
+        <figure>
+          <a href="#img6"><img src="https://picsum.photos/seed/torez1/800/600" alt="Вид улицы"></a>
+          <figcaption>Вид улицы</figcaption>
+        </figure>
+      </div>
+      <p style="color:var(--muted);font-size:0.95rem;margin-top:8px">Изображения открываются в "lightbox" — использован CSS-паттерн <code>:target</code>.</p>
+    </section>
+
+    <hr />
+
+    <section>
+      <h2>Актуальные события</h2>
+      <article>
+        <ul>
+          <li><time datetime="2025-09-29">29.09.2025</time> — Надеемся на мирное небо</li>
+          <li><time datetime="2024-06-01">01.06.2024</time> — Культурное событие в ДК.</li>
+          <li><time datetime="2023-09-10">10.09.2023</time> — Районный фестиваль.</li>
+        </ul>
+        <details>
+          <summary>Архив новостей</summary>
+          <p style="color:var(--muted)">Дополнительные события и заметки можно разместить здесь. К сожалению, все новости были утеряны.</p>
+        </details>
+      </article>
+    </section>
+  </section>
+
+
+  <!-- ====== HISTORY ====== -->
+  <section id="history" class="page" aria-labelledby="history-title">
+    <h1 id="history-title">История города</h1>
+    <p>Краткая хронология значимых событий:</p>
+    <div class="table-wrap">
+      <table>
+        <caption>Хронология</caption>
+        <thead><tr><th>Дата</th><th>Событие</th><th>Краткое описание</th></tr></thead>
+        <tbody>
+          <tr><td><time datetime="1778">1778</time></td><td>Основание</td><td>Первое упоминание посёлка в документах.</td></tr>
+          <tr><td><time datetime="1868">1868</time></td><td>Развитие поселения</td><td>Рост населения и начало промышленного этапа.</td></tr>
+          <tr><td><time datetime="1906">1906</time></td><td>Строительство церкви</td><td>Сооружение одной из первых крупных церквей.</td></tr>
+          <tr><td><time datetime="1941-10-31">31.10.1941</time></td><td>Оккупация</td><td>Вторжение и оккупация во время ВОВ.</td></tr>
+          <tr><td><time datetime="1943-09-02">02.09.1943</time></td><td>Освобождение</td><td>Город освобождён в ходе военных операций.</td></tr>
+          <tr><td><time datetime="1958">1958</time></td><td>Рост</td><td>Включение близлежащих посёлков в состав города.</td></tr>
+          <tr><td><time datetime="1964-07-16">16.07.1964</time></td><td>Переименование</td><td>Город назван в честь М. Тореза.</td></tr>
+          <tr><td><time datetime="1989">1989</time></td><td>Пик промышленности</td><td>Развитая угледобывающая отрасль.</td></tr>
+          <tr><td><time datetime="2014-06">06.2014</time></td><td>Смена контроля</td><td>Политические изменения в регионе.</td></tr>
+          <tr><td><time datetime="2016-05-12">12.05.2016</time></td><td>Переименование (ВР)</td><td>Верховная Рада переименовала Торез в Чистякове.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ====== INFRASTRUCTURE ====== -->
+  <section id="infrastructure" class="page" aria-labelledby="infra-title">
+    <h1 id="infra-title">Инфраструктура</h1>
+    <article>
+      <h2>Географическое положение</h2>
+      <p>Город находится в Донбассе, Донецкая область. Регион имеет сеть дорог, железную дорогу и местное транспортное сообщение.</p>
+
+      <h2>Карта</h2>
+      <div class="map" aria-hidden="false">
+        <iframe title="Карта Торез" src="https://yandex.ru/map-widget/v1/?ll=38.614700%2C48.025800&z=17&l=map&pt=38.615090,48.025900,pm2rdm" width="100%" height="100%" style="border:0" loading="lazy"></iframe>
+      </div>
+
+      <h2>Транспорт</h2>
+      <details>
+        <summary>Система общественного транспорта</summary>
+        <p>Районные автобусные маршруты, междугороднее сообщение, железнодорожное сообщение (если активно).</p>
+      </details>
+    </article>
+  </section>
+
+  <!-- ====== CULTURE ====== -->
+  <section id="culture" class="page" aria-labelledby="culture-title">
+    <h1 id="culture-title">Культура и искусство</h1>
+    <article>
+      <p>Информация о театрах, музеях, дворцах культуры и фестивалях. Здесь можно перечислить учреждения и важнейшие культурные события.</p>
+      <aside style="margin-top:12px;padding:12px;background:#fafafa;border-radius:8px">
+        <h3>Известные деятели</h3>
+        <p style="color:var(--muted)">Краткие заметки о людях культуры, связанных с городом.</p>
+      </aside>
+    </article>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section id="about" class="page" aria-labelledby="about-title">
+    <h1 id="about-title">О разработчике</h1>
+    <article style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
+      <figure style="margin:0">
+        <img src="https://randomuser.me/api/portraits/lego/2.jpg" alt="Фото разработчика" 
+                                                        style="width:160px;height:160px;object-fit:cover;border-radius:10px">
+      </figure>
+      <div style="flex:1;min-width:240px">
+        <p><strong>Лаптиев Анатолий</strong> — студент/разработчик. Родился в Донецке. Учусь в университете на программиста, 
+                                                                              где изучаю несколько языков и направлений.</p>
+        <p style="color:var(--muted)">GitHub - <a href="https://github.com/Amudz1"> https://github.com/Amudz1</a> </p>
+      </div>
+    </article>
+
+    <h2 style="margin-top:16px">Профессиональные навыки</h2>
+    <div class="skills" aria-hidden="false">
+      <div class="skill-bar">
+        <span class="label">Python</span>
+        <div class="bar w80">80%</div>
+      </div>
+      <div class="skill-bar">
+        <span class="label">C++</span>
+        <div class="bar w40">40%</div>
+      </div>
+       <div class="skill-bar">
+        <span class="label">C#</span>
+        <div class="bar w40">40%</div>
+      </div>
+      <div class="skill-bar">
+        <span class="label">HTML</span>
+        <div class="bar w50">50%</div>
+      </div>
+      <div class="skill-bar">
+        <span class="label">CSS</span>
+        <div class="bar w30">30%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section id="contact" class="page" aria-labelledby="contact-title">
+    <h1 id="contact-title">Контакты — форма обратной связи</h1>
+    <form class="contact-form" action="#" method="post" novalidate>
+      <label for="name">Имя</label>
+      <input id="name" name="name" type="text" placeholder="Ваше имя" required minlength="2">
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+      <label for="topic">Тема</label>
+      <select id="topic" name="topic" required>
+        <option value="">— выберите —</option>
+        <option value="question">Вопрос</option>
+        <option value="feedback">Отзыв</option>
+      </select>
+
+      <label for="message">Сообщение</label>
+      <textarea id="message" name="message" rows="6" required minlength="10" placeholder="Текст сообщения"></textarea>
+
+      <button type="submit">Отправить</button>
+      <p style="color:var(--muted);font-size:0.9rem;margin-top:8px">Форма использует HTML5-валидацию.</p>
+    </form>
+  </section>
+
+</main>
+
+<!-- ====== LIGHTBOX TARGETS ====== -->
+<div id="img1" class="lightbox" aria-hidden="true">
+  <a class="close" href="#" aria-label="Закрыть">✕</a>
+  <img src="https://pic.sirius.org.ru/di/A3TN/fontan-park-torez.jpg" alt="Центр города Торез — увеличенное">
+  <div class="caption">Центр города — Торез</div>
+</div>
+
+<div id="img2" class="lightbox" aria-hidden="true">
+  <a class="close" href="#" aria-label="Закрыть">✕</a>
+  <img src="https://torez-r897.gosweb.gosuslugi.ru/netcat_files/generated/110/176/400x300/3/ba83290b7e3d5595dd9610b8ea33fbf8.jpg" alt="Памятник шахтёрам — увеличенное">
+  <div class="caption">Памятник шахтёрам</div>
+</div>
+
+<div id="img3" class="lightbox" aria-hidden="true">
+  <a class="close" href="#" aria-label="Закрыть">✕</a>
+  <img src="https://core-pht-proxy.maps.yandex.ru/v1/photos/download?photo_id=j8Vw3SEbADcIlxaNqnVgwQ&image_size=XXL" alt="Городской парк — увеличенное">
+  <div class="caption">Городской парк</div>
+</div>
+
+<div id="img4" class="lightbox" aria-hidden="true">
+  <a class="close" href="#" aria-label="Закрыть">✕</a>
+  <img src="https://core-pht-proxy.maps.yandex.ru/v1/photos/download?photo_id=7bW9pEO3n51GAr6Pg75&image_size=X4L" alt="Краеведческий музей — увеличенное">
+  <div class="caption">Краеведческий музей</div>
+</div>
+
+<div id="img5" class="lightbox" aria-hidden="true">
+  <a class="close" href="#" aria-label="Закрыть">✕</a>
+  <img src="https://core-pht-proxy.maps.yandex.ru/v1/photos/download?photo_id=875OxD9L1JpHeXhNmXkboQ&image_size=XXL" alt="Церковь — увеличенное">
+  <div class="caption">Церковь в Торезе</div>
+</div>
+
+<div id="img6" class="lightbox" aria-hidden="true">
+  <a class="close" href="#" aria-label="Закрыть">✕</a>
+  <img src="https://picsum.photos/seed/torez1/1200/900" alt="Вид улицы — увеличенное">
+  <div class="caption">Вид улицы</div>
+</div>
+
+<footer>
+  <div class="container">
+    <p>Все права защищены. Кроме ваших.© 2025</p>
+  </div>
+</footer>
+<aside class="side-panel">
+    <div class="vertical-text">ТУТ МОГЛА БЫТЬ ВАША РЕКЛАМА</div>
+</aside>
+</body>
+</html>
